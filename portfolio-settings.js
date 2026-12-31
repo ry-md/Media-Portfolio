@@ -1,6 +1,6 @@
 // Optional owner-supplied details. Blank values keep the corresponding features hidden.
 window.RYAN_SETTINGS = {
-  email: '',
+  email: 'rynahyuna0613@gmail.com',
   line: '',
   instagram: '',
   portrait: '', // e.g. assets/ryan.jpg
